@@ -14,7 +14,7 @@ permissions:
 jobs:
   build-macos:
     name: Build & Package macOS (.dmg)
-    runs-on: macos-latest
+    runs-on: macos-15-intel
 
     steps:
       - name: Checkout repository
