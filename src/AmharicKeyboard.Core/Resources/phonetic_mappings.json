@@ -1,0 +1,722 @@
+{
+  "version": "1.0",
+  "source": "AmharicPowerPack7 Phonetic Typing Guide",
+  "orderNames": [
+    "ግዕዝ (1st)",
+    "ካዕብ (2nd)",
+    "ሣልስ (3rd)",
+    "ራብዕ (4th)",
+    "ኃምስ (5th)",
+    "ሳድስ (6th)",
+    "ሳብዕ (7th)",
+    "ዘመደ-ግዕዝ",
+    "ዘመደ-ካዕብ",
+    "ዘመደ-ሣልስ",
+    "ዘመደ-ራብዕ",
+    "ዘመደ-ኃምስ"
+  ],
+  "amharic": {
+    "families": [
+      {
+        "name": "ሆይ",
+        "entries": [
+          { "order": 1, "keys": ["he"], "char": "ሀ" },
+          { "order": 2, "keys": ["hu"], "char": "ሁ" },
+          { "order": 3, "keys": ["hi"], "char": "ሂ" },
+          { "order": 4, "keys": ["ha"], "char": "ሃ" },
+          { "order": 5, "keys": ["hie"], "char": "ሄ" },
+          { "order": 6, "keys": ["h"], "char": "ህ" },
+          { "order": 7, "keys": ["ho"], "char": "ሆ" }
+        ]
+      },
+      {
+        "name": "ላዊ",
+        "entries": [
+          { "order": 1, "keys": ["le"], "char": "ለ" },
+          { "order": 2, "keys": ["lu"], "char": "ሉ" },
+          { "order": 3, "keys": ["li"], "char": "ሊ" },
+          { "order": 4, "keys": ["la"], "char": "ላ" },
+          { "order": 5, "keys": ["lie"], "char": "ሌ" },
+          { "order": 6, "keys": ["l"], "char": "ል" },
+          { "order": 7, "keys": ["lo"], "char": "ሎ" },
+          { "order": 11, "keys": ["lua"], "char": "ሏ" }
+        ]
+      },
+      {
+        "name": "ሐውት",
+        "entries": [
+          { "order": 1, "keys": ["He"], "char": "ሐ" },
+          { "order": 2, "keys": ["Hu"], "char": "ሑ" },
+          { "order": 3, "keys": ["Hi"], "char": "ሒ" },
+          { "order": 4, "keys": ["Ha"], "char": "ሓ" },
+          { "order": 5, "keys": ["Hie"], "char": "ሔ" },
+          { "order": 6, "keys": ["H"], "char": "ሕ" },
+          { "order": 7, "keys": ["Ho"], "char": "ሖ" },
+          { "order": 11, "keys": ["Hua"], "char": "ሗ" }
+        ]
+      },
+      {
+        "name": "ማይ",
+        "entries": [
+          { "order": 1, "keys": ["me"], "char": "መ" },
+          { "order": 2, "keys": ["mu"], "char": "ሙ" },
+          { "order": 3, "keys": ["mi"], "char": "ሚ" },
+          { "order": 4, "keys": ["ma"], "char": "ማ" },
+          { "order": 5, "keys": ["mie"], "char": "ሜ" },
+          { "order": 6, "keys": ["m"], "char": "ም" },
+          { "order": 7, "keys": ["mo"], "char": "ሞ" },
+          { "order": 11, "keys": ["mua"], "char": "ሟ" }
+        ]
+      },
+      {
+        "name": "ሠውት",
+        "entries": [
+          { "order": 1, "keys": ["sse"], "char": "ሠ" },
+          { "order": 2, "keys": ["ssu"], "char": "ሡ" },
+          { "order": 3, "keys": ["ssi"], "char": "ሢ" },
+          { "order": 4, "keys": ["ssa"], "char": "ሣ" },
+          { "order": 5, "keys": ["ssie"], "char": "ሤ" },
+          { "order": 6, "keys": ["ss"], "char": "ሥ" },
+          { "order": 7, "keys": ["sso"], "char": "ሦ" },
+          { "order": 11, "keys": ["ssua"], "char": "ሧ" }
+        ]
+      },
+      {
+        "name": "ርእስ",
+        "entries": [
+          { "order": 1, "keys": ["re"], "char": "ረ" },
+          { "order": 2, "keys": ["ru"], "char": "ሩ" },
+          { "order": 3, "keys": ["ri"], "char": "ሪ" },
+          { "order": 4, "keys": ["ra"], "char": "ራ" },
+          { "order": 5, "keys": ["rie"], "char": "ሬ" },
+          { "order": 6, "keys": ["r"], "char": "ር" },
+          { "order": 7, "keys": ["ro"], "char": "ሮ" },
+          { "order": 11, "keys": ["rua"], "char": "ሯ" }
+        ]
+      },
+      {
+        "name": "ሳት",
+        "entries": [
+          { "order": 1, "keys": ["se"], "char": "ሰ" },
+          { "order": 2, "keys": ["su"], "char": "ሱ" },
+          { "order": 3, "keys": ["si"], "char": "ሲ" },
+          { "order": 4, "keys": ["sa"], "char": "ሳ" },
+          { "order": 5, "keys": ["sie"], "char": "ሴ" },
+          { "order": 6, "keys": ["s"], "char": "ስ" },
+          { "order": 7, "keys": ["so"], "char": "ሶ" },
+          { "order": 11, "keys": ["sua"], "char": "ሷ" }
+        ]
+      },
+      {
+        "name": "ሻ-ሳት",
+        "entries": [
+          { "order": 1, "keys": ["xe"], "char": "ሸ" },
+          { "order": 2, "keys": ["xu"], "char": "ሹ" },
+          { "order": 3, "keys": ["xi"], "char": "ሺ" },
+          { "order": 4, "keys": ["xa"], "char": "ሻ" },
+          { "order": 5, "keys": ["xie"], "char": "ሼ" },
+          { "order": 6, "keys": ["x"], "char": "ሽ" },
+          { "order": 7, "keys": ["xo"], "char": "ሾ" },
+          { "order": 11, "keys": ["xua"], "char": "ሿ" }
+        ]
+      },
+      {
+        "name": "ቃፍ",
+        "entries": [
+          { "order": 1, "keys": ["qe"], "char": "ቀ" },
+          { "order": 2, "keys": ["qu"], "char": "ቁ" },
+          { "order": 3, "keys": ["qi"], "char": "ቂ" },
+          { "order": 4, "keys": ["qa"], "char": "ቃ" },
+          { "order": 5, "keys": ["qie"], "char": "ቄ" },
+          { "order": 6, "keys": ["q"], "char": "ቅ" },
+          { "order": 7, "keys": ["qo"], "char": "ቆ" },
+          { "order": 8, "keys": ["que"], "char": "ቈ" },
+          { "order": 9, "keys": ["qui"], "char": "ቊ" },
+          { "order": 10, "keys": ["quu"], "char": "ቍ" },
+          { "order": 11, "keys": ["qua"], "char": "ቋ" },
+          { "order": 12, "keys": ["quie"], "char": "ቌ" }
+        ]
+      },
+      {
+        "name": "ቤት",
+        "entries": [
+          { "order": 1, "keys": ["be"], "char": "በ" },
+          { "order": 2, "keys": ["bu"], "char": "ቡ" },
+          { "order": 3, "keys": ["bi"], "char": "ቢ" },
+          { "order": 4, "keys": ["ba"], "char": "ባ" },
+          { "order": 5, "keys": ["bie"], "char": "ቤ" },
+          { "order": 6, "keys": ["b"], "char": "ብ" },
+          { "order": 7, "keys": ["bo"], "char": "ቦ" },
+          { "order": 11, "keys": ["bua"], "char": "ቧ" }
+        ]
+      },
+      {
+        "name": "ቬ-ቤት",
+        "entries": [
+          { "order": 1, "keys": ["ve"], "char": "ቨ" },
+          { "order": 2, "keys": ["vu"], "char": "ቩ" },
+          { "order": 3, "keys": ["vi"], "char": "ቪ" },
+          { "order": 4, "keys": ["va"], "char": "ቫ" },
+          { "order": 5, "keys": ["vie"], "char": "ቬ" },
+          { "order": 6, "keys": ["v"], "char": "ቭ" },
+          { "order": 7, "keys": ["vo"], "char": "ቮ" },
+          { "order": 11, "keys": ["vua"], "char": "ቯ" }
+        ]
+      },
+      {
+        "name": "ታው",
+        "entries": [
+          { "order": 1, "keys": ["te"], "char": "ተ" },
+          { "order": 2, "keys": ["tu"], "char": "ቱ" },
+          { "order": 3, "keys": ["ti"], "char": "ቲ" },
+          { "order": 4, "keys": ["ta"], "char": "ታ" },
+          { "order": 5, "keys": ["tie"], "char": "ቴ" },
+          { "order": 6, "keys": ["t"], "char": "ት" },
+          { "order": 7, "keys": ["to"], "char": "ቶ" },
+          { "order": 11, "keys": ["tua"], "char": "ቷ" }
+        ]
+      },
+      {
+        "name": "ቻ-ታው",
+        "entries": [
+          { "order": 1, "keys": ["ce"], "char": "ቸ" },
+          { "order": 2, "keys": ["cu"], "char": "ቹ" },
+          { "order": 3, "keys": ["ci"], "char": "ቺ" },
+          { "order": 4, "keys": ["ca"], "char": "ቻ" },
+          { "order": 5, "keys": ["cie"], "char": "ቼ" },
+          { "order": 6, "keys": ["c"], "char": "ች" },
+          { "order": 7, "keys": ["co"], "char": "ቾ" },
+          { "order": 11, "keys": ["cua"], "char": "ቿ" }
+        ]
+      },
+      {
+        "name": "ኀርም",
+        "entries": [
+          { "order": 1, "keys": ["hhe"], "char": "ኀ" },
+          { "order": 2, "keys": ["hhu"], "char": "ኁ" },
+          { "order": 3, "keys": ["hhi"], "char": "ኂ" },
+          { "order": 4, "keys": ["hha"], "char": "ኃ" },
+          { "order": 5, "keys": ["hhie"], "char": "ኄ" },
+          { "order": 6, "keys": ["hh"], "char": "ኅ" },
+          { "order": 7, "keys": ["hho"], "char": "ኆ" },
+          { "order": 8, "keys": ["hue"], "char": "ኈ" },
+          { "order": 9, "keys": ["hui"], "char": "ኊ" },
+          { "order": 10, "keys": ["huu"], "char": "ኍ" },
+          { "order": 11, "keys": ["hua"], "char": "ኋ" },
+          { "order": 12, "keys": ["huie"], "char": "ኌ" }
+        ]
+      },
+      {
+        "name": "ነሐስ",
+        "entries": [
+          { "order": 1, "keys": ["ne"], "char": "ነ" },
+          { "order": 2, "keys": ["nu"], "char": "ኑ" },
+          { "order": 3, "keys": ["ni"], "char": "ኒ" },
+          { "order": 4, "keys": ["na"], "char": "ና" },
+          { "order": 5, "keys": ["nie"], "char": "ኔ" },
+          { "order": 6, "keys": ["n"], "char": "ን" },
+          { "order": 7, "keys": ["no"], "char": "ኖ" },
+          { "order": 11, "keys": ["nua"], "char": "ኗ" }
+        ]
+      },
+      {
+        "name": "ኛ-ነሐስ",
+        "entries": [
+          { "order": 1, "keys": ["Ne"], "char": "ኘ" },
+          { "order": 2, "keys": ["Nu"], "char": "ኙ" },
+          { "order": 3, "keys": ["Ni"], "char": "ኚ" },
+          { "order": 4, "keys": ["Na"], "char": "ኛ" },
+          { "order": 5, "keys": ["Nie"], "char": "ኜ" },
+          { "order": 6, "keys": ["N"], "char": "ኝ" },
+          { "order": 7, "keys": ["No"], "char": "ኞ" },
+          { "order": 11, "keys": ["Nua"], "char": "ኟ" }
+        ]
+      },
+      {
+        "name": "አልፍ",
+        "entries": [
+          { "order": 1, "keys": ["a"], "char": "አ" },
+          { "order": 2, "keys": ["u"], "char": "ኡ" },
+          { "order": 3, "keys": ["i"], "char": "ኢ" },
+          { "order": 4, "keys": ["ea"], "char": "ኣ" },
+          { "order": 5, "keys": ["ie"], "char": "ኤ" },
+          { "order": 6, "keys": ["e"], "char": "እ" },
+          { "order": 7, "keys": ["o"], "char": "ኦ" },
+          { "order": 8, "keys": ["ae"], "char": "ኧ" }
+        ]
+      },
+      {
+        "name": "ካፍ",
+        "entries": [
+          { "order": 1, "keys": ["ke"], "char": "ከ" },
+          { "order": 2, "keys": ["ku"], "char": "ኩ" },
+          { "order": 3, "keys": ["ki"], "char": "ኪ" },
+          { "order": 4, "keys": ["ka"], "char": "ካ" },
+          { "order": 5, "keys": ["kie"], "char": "ኬ" },
+          { "order": 6, "keys": ["k"], "char": "ክ" },
+          { "order": 7, "keys": ["ko"], "char": "ኮ" },
+          { "order": 8, "keys": ["kue"], "char": "ኰ" },
+          { "order": 9, "keys": ["kui"], "char": "ኲ" },
+          { "order": 10, "keys": ["kuu"], "char": "ኵ" },
+          { "order": 11, "keys": ["kua"], "char": "ኳ" },
+          { "order": 12, "keys": ["kuie"], "char": "ኴ" }
+        ]
+      },
+      {
+        "name": "ኻ-ካፍ",
+        "entries": [
+          { "order": 1, "keys": ["Ke"], "char": "ኸ" },
+          { "order": 2, "keys": ["Ku"], "char": "ኹ" },
+          { "order": 3, "keys": ["Ki"], "char": "ኺ" },
+          { "order": 4, "keys": ["Ka"], "char": "ኻ" },
+          { "order": 5, "keys": ["Kie"], "char": "ኼ" },
+          { "order": 6, "keys": ["K"], "char": "ኽ" },
+          { "order": 7, "keys": ["Ko"], "char": "ኾ" }
+        ]
+      },
+      {
+        "name": "ወዌ",
+        "entries": [
+          { "order": 1, "keys": ["we"], "char": "ወ" },
+          { "order": 2, "keys": ["wu"], "char": "ዉ" },
+          { "order": 3, "keys": ["wi"], "char": "ዊ" },
+          { "order": 4, "keys": ["wa"], "char": "ዋ" },
+          { "order": 5, "keys": ["wie"], "char": "ዌ" },
+          { "order": 6, "keys": ["w"], "char": "ው" },
+          { "order": 7, "keys": ["wo"], "char": "ዎ" }
+        ]
+      },
+      {
+        "name": "ዐይን",
+        "entries": [
+          { "order": 1, "keys": ["A", "aaa"], "char": "ዐ" },
+          { "order": 2, "keys": ["Au", "uu"], "char": "ዑ" },
+          { "order": 3, "keys": ["Ai", "ii"], "char": "ዒ" },
+          { "order": 4, "keys": ["Aa", "aa"], "char": "ዓ" },
+          { "order": 5, "keys": ["Aie", "iie"], "char": "ዔ" },
+          { "order": 6, "keys": ["Ae", "ee"], "char": "ዕ" },
+          { "order": 7, "keys": ["Ao", "oo"], "char": "ዖ" }
+        ]
+      },
+      {
+        "name": "ዘይ",
+        "entries": [
+          { "order": 1, "keys": ["ze"], "char": "ዘ" },
+          { "order": 2, "keys": ["zu"], "char": "ዙ" },
+          { "order": 3, "keys": ["zi"], "char": "ዚ" },
+          { "order": 4, "keys": ["za"], "char": "ዛ" },
+          { "order": 5, "keys": ["zie"], "char": "ዜ" },
+          { "order": 6, "keys": ["z"], "char": "ዝ" },
+          { "order": 7, "keys": ["zo"], "char": "ዞ" },
+          { "order": 11, "keys": ["zua"], "char": "ዟ" }
+        ]
+      },
+      {
+        "name": "ዠ-ዘይ",
+        "entries": [
+          { "order": 1, "keys": ["Ze"], "char": "ዠ" },
+          { "order": 2, "keys": ["Zu"], "char": "ዡ" },
+          { "order": 3, "keys": ["Zi"], "char": "ዢ" },
+          { "order": 4, "keys": ["Za"], "char": "ዣ" },
+          { "order": 5, "keys": ["Zie"], "char": "ዤ" },
+          { "order": 6, "keys": ["Z"], "char": "ዥ" },
+          { "order": 7, "keys": ["Zo"], "char": "ዦ" },
+          { "order": 11, "keys": ["Zua"], "char": "ዧ" }
+        ]
+      },
+      {
+        "name": "የመነ",
+        "entries": [
+          { "order": 1, "keys": ["ye"], "char": "የ" },
+          { "order": 2, "keys": ["yu"], "char": "ዩ" },
+          { "order": 3, "keys": ["yi"], "char": "ዪ" },
+          { "order": 4, "keys": ["ya"], "char": "ያ" },
+          { "order": 5, "keys": ["yie"], "char": "ዬ" },
+          { "order": 6, "keys": ["y"], "char": "ይ" },
+          { "order": 7, "keys": ["yo"], "char": "ዮ" }
+        ]
+      },
+      {
+        "name": "ድንት",
+        "entries": [
+          { "order": 1, "keys": ["de"], "char": "ደ" },
+          { "order": 2, "keys": ["du"], "char": "ዱ" },
+          { "order": 3, "keys": ["di"], "char": "ዲ" },
+          { "order": 4, "keys": ["da"], "char": "ዳ" },
+          { "order": 5, "keys": ["die"], "char": "ዴ" },
+          { "order": 6, "keys": ["d"], "char": "ድ" },
+          { "order": 7, "keys": ["do"], "char": "ዶ" },
+          { "order": 11, "keys": ["dua"], "char": "ዷ" }
+        ]
+      },
+      {
+        "name": "ጅ-ድንት",
+        "entries": [
+          { "order": 1, "keys": ["je"], "char": "ጀ" },
+          { "order": 2, "keys": ["ju"], "char": "ጁ" },
+          { "order": 3, "keys": ["ji"], "char": "ጂ" },
+          { "order": 4, "keys": ["ja"], "char": "ጃ" },
+          { "order": 5, "keys": ["jie"], "char": "ጄ" },
+          { "order": 6, "keys": ["j"], "char": "ጅ" },
+          { "order": 7, "keys": ["jo"], "char": "ጆ" },
+          { "order": 11, "keys": ["jua"], "char": "ጇ" }
+        ]
+      },
+      {
+        "name": "ገምል",
+        "entries": [
+          { "order": 1, "keys": ["ge"], "char": "ገ" },
+          { "order": 2, "keys": ["gu"], "char": "ጉ" },
+          { "order": 3, "keys": ["gi"], "char": "ጊ" },
+          { "order": 4, "keys": ["ga"], "char": "ጋ" },
+          { "order": 5, "keys": ["gie"], "char": "ጌ" },
+          { "order": 6, "keys": ["g"], "char": "ግ" },
+          { "order": 7, "keys": ["go"], "char": "ጎ" },
+          { "order": 8, "keys": ["gue"], "char": "ጐ" },
+          { "order": 9, "keys": ["gui"], "char": "ጒ" },
+          { "order": 10, "keys": ["guu"], "char": "ጕ" },
+          { "order": 11, "keys": ["gua"], "char": "ጓ" },
+          { "order": 12, "keys": ["guie"], "char": "ጔ" }
+        ]
+      },
+      {
+        "name": "ጠይት",
+        "entries": [
+          { "order": 1, "keys": ["Te"], "char": "ጠ" },
+          { "order": 2, "keys": ["Tu"], "char": "ጡ" },
+          { "order": 3, "keys": ["Ti"], "char": "ጢ" },
+          { "order": 4, "keys": ["Ta"], "char": "ጣ" },
+          { "order": 5, "keys": ["Tie"], "char": "ጤ" },
+          { "order": 6, "keys": ["T"], "char": "ጥ" },
+          { "order": 7, "keys": ["To"], "char": "ጦ" },
+          { "order": 11, "keys": ["Tua"], "char": "ጧ" }
+        ]
+      },
+      {
+        "name": "ጨ-ጠይት",
+        "entries": [
+          { "order": 1, "keys": ["Ce"], "char": "ጨ" },
+          { "order": 2, "keys": ["Cu"], "char": "ጩ" },
+          { "order": 3, "keys": ["Ci"], "char": "ጪ" },
+          { "order": 4, "keys": ["Ca"], "char": "ጫ" },
+          { "order": 5, "keys": ["Cie"], "char": "ጬ" },
+          { "order": 6, "keys": ["C"], "char": "ጭ" },
+          { "order": 7, "keys": ["Co"], "char": "ጮ" },
+          { "order": 11, "keys": ["Cua"], "char": "ጯ" }
+        ]
+      },
+      {
+        "name": "ጰይት",
+        "entries": [
+          { "order": 1, "keys": ["Pe"], "char": "ጰ" },
+          { "order": 2, "keys": ["Pu"], "char": "ጱ" },
+          { "order": 3, "keys": ["Pi"], "char": "ጲ" },
+          { "order": 4, "keys": ["Pa"], "char": "ጳ" },
+          { "order": 5, "keys": ["Pie"], "char": "ጴ" },
+          { "order": 6, "keys": ["P"], "char": "ጵ" },
+          { "order": 7, "keys": ["Po"], "char": "ጶ" },
+          { "order": 11, "keys": ["Pua"], "char": "ጷ" }
+        ]
+      },
+      {
+        "name": "ጸደይ",
+        "entries": [
+          { "order": 1, "keys": ["Se"], "char": "ጸ" },
+          { "order": 2, "keys": ["Su"], "char": "ጹ" },
+          { "order": 3, "keys": ["Si"], "char": "ጺ" },
+          { "order": 4, "keys": ["Sa"], "char": "ጻ" },
+          { "order": 5, "keys": ["Sie"], "char": "ጼ" },
+          { "order": 6, "keys": ["S"], "char": "ጽ" },
+          { "order": 7, "keys": ["So"], "char": "ጾ" },
+          { "order": 11, "keys": ["Sua"], "char": "ጿ" }
+        ]
+      },
+      {
+        "name": "ፀጳ",
+        "entries": [
+          { "order": 1, "keys": ["SSe"], "char": "ፀ" },
+          { "order": 2, "keys": ["SSu"], "char": "ፁ" },
+          { "order": 3, "keys": ["SSi"], "char": "ፂ" },
+          { "order": 4, "keys": ["SSa"], "char": "ፃ" },
+          { "order": 5, "keys": ["SSie"], "char": "ፄ" },
+          { "order": 6, "keys": ["SS"], "char": "ፅ" },
+          { "order": 7, "keys": ["SSo"], "char": "ፆ" }
+        ]
+      },
+      {
+        "name": "አፍ",
+        "entries": [
+          { "order": 1, "keys": ["fe"], "char": "ፈ" },
+          { "order": 2, "keys": ["fu"], "char": "ፉ" },
+          { "order": 3, "keys": ["fi"], "char": "ፊ" },
+          { "order": 4, "keys": ["fa"], "char": "ፋ" },
+          { "order": 5, "keys": ["fie"], "char": "ፌ" },
+          { "order": 6, "keys": ["f"], "char": "ፍ" },
+          { "order": 7, "keys": ["fo"], "char": "ፎ" },
+          { "order": 11, "keys": ["fua"], "char": "ፏ" }
+        ]
+      },
+      {
+        "name": "ፕሳ",
+        "entries": [
+          { "order": 1, "keys": ["pe"], "char": "ፐ" },
+          { "order": 2, "keys": ["pu"], "char": "ፑ" },
+          { "order": 3, "keys": ["pi"], "char": "ፒ" },
+          { "order": 4, "keys": ["pa"], "char": "ፓ" },
+          { "order": 5, "keys": ["pie"], "char": "ፔ" },
+          { "order": 6, "keys": ["p"], "char": "ፕ" },
+          { "order": 7, "keys": ["po"], "char": "ፖ" },
+          { "order": 11, "keys": ["pua"], "char": "ፗ" }
+        ]
+      }
+    ],
+    "punctuation": [
+      { "keys": [":"], "char": "፡", "description": "Ethiopic wordspace (Hulet Neteb)" },
+      { "keys": ["::"], "char": "።", "description": "Ethiopic full stop (Arat Neteb)" },
+      { "keys": [","], "char": "፣", "description": "Ethiopic comma (Netela Serez)" },
+      { "keys": [";"], "char": "፤", "description": "Ethiopic semicolon (Dirib Serez)" },
+      { "keys": [",,"], "char": "፥", "description": "Ethiopic colon" },
+      { "keys": [":-"], "char": "፦", "description": "Ethiopic preface colon" },
+      { "keys": ["''"], "char": "'", "description": "Literal apostrophe" },
+      { "keys": [",,,"], "char": ",", "description": "English comma" },
+      { "keys": [";;"], "char": ";", "description": "English semicolon" }
+    ],
+    "numbers": [
+      { "keys": ["'1"], "char": "፩" },
+      { "keys": ["'2"], "char": "፪" },
+      { "keys": ["'3"], "char": "፫" },
+      { "keys": ["'4"], "char": "፬" },
+      { "keys": ["'5"], "char": "፭" },
+      { "keys": ["'6"], "char": "፮" },
+      { "keys": ["'7"], "char": "፯" },
+      { "keys": ["'8"], "char": "፰" },
+      { "keys": ["'9"], "char": "፱" },
+      { "keys": ["'10"], "char": "፲" },
+      { "keys": ["'20"], "char": "፳" },
+      { "keys": ["'30"], "char": "፴" },
+      { "keys": ["'40"], "char": "፵" },
+      { "keys": ["'50"], "char": "፶" },
+      { "keys": ["'60"], "char": "፷" },
+      { "keys": ["'70"], "char": "፸" },
+      { "keys": ["'80"], "char": "፹" },
+      { "keys": ["'90"], "char": "፺" },
+      { "keys": ["'100"], "char": "፻" },
+      { "keys": ["'1000"], "char": "፲፻" },
+      { "keys": ["'10000"], "char": "፼" }
+    ]
+  },
+  "unicodeExtensions": {
+    "groups": [
+      {
+        "name": "Awngi / Blin / Kayla / Kufal / Quara / Qimant / Xamtanga",
+        "entries": [
+          { "keys": ["Ge"], "char": "ጘ" },
+          { "keys": ["Gu"], "char": "ጙ" },
+          { "keys": ["Gi"], "char": "ጚ" },
+          { "keys": ["Ga"], "char": "ጛ" },
+          { "keys": ["Gie"], "char": "ጜ" },
+          { "keys": ["G"], "char": "ጝ" },
+          { "keys": ["Go"], "char": "ጞ" },
+          { "keys": ["Gue"], "char": "ⶓ" },
+          { "keys": ["Gui"], "char": "ⶔ" },
+          { "keys": ["Guu"], "char": "ⶖ" },
+          { "keys": ["Gua"], "char": "ጟ" },
+          { "keys": ["Guie"], "char": "ⶕ" }
+        ]
+      },
+      {
+        "name": "Bench",
+        "entries": [
+          { "keys": ["xxe"], "char": "ⶠ" },
+          { "keys": ["xxu"], "char": "ⶡ" },
+          { "keys": ["xxi"], "char": "ⶢ" },
+          { "keys": ["xxa"], "char": "ⶣ" },
+          { "keys": ["xxie"], "char": "ⶤ" },
+          { "keys": ["xx"], "char": "ⶥ" },
+          { "keys": ["xxo"], "char": "ⶦ" },
+          { "keys": ["cce"], "char": "ⶨ" },
+          { "keys": ["ccu"], "char": "ⶩ" },
+          { "keys": ["cci"], "char": "ⶪ" },
+          { "keys": ["cca"], "char": "ⶫ" },
+          { "keys": ["ccie"], "char": "ⶬ" },
+          { "keys": ["cc"], "char": "ⶭ" },
+          { "keys": ["cco"], "char": "ⶮ" },
+          { "keys": ["ZZe"], "char": "ⶰ" },
+          { "keys": ["ZZu"], "char": "ⶱ" },
+          { "keys": ["ZZi"], "char": "ⶲ" },
+          { "keys": ["ZZa"], "char": "ⶳ" },
+          { "keys": ["ZZie"], "char": "ⶴ" },
+          { "keys": ["ZZ"], "char": "ⶵ" },
+          { "keys": ["ZZo"], "char": "ⶶ" },
+          { "keys": ["CCe"], "char": "ⶸ" },
+          { "keys": ["CCu"], "char": "ⶹ" },
+          { "keys": ["CCi"], "char": "ⶺ" },
+          { "keys": ["CCa"], "char": "ⶻ" },
+          { "keys": ["CCie"], "char": "ⶼ" },
+          { "keys": ["CC"], "char": "ⶽ" },
+          { "keys": ["CCo"], "char": "ⶾ" }
+        ]
+      },
+      {
+        "name": "Ge'ez Cantillation & Punctuation",
+        "entries": [
+          { "keys": ["_"], "char": "_" },
+          { "keys": ["_1"], "char": "᎐" },
+          { "keys": ["_2"], "char": "᎑" },
+          { "keys": ["_3"], "char": "᎒" },
+          { "keys": ["_4"], "char": "᎓" },
+          { "keys": ["_5"], "char": "᎔" },
+          { "keys": ["_6"], "char": "᎕" },
+          { "keys": ["_7"], "char": "᎖" },
+          { "keys": ["_8"], "char": "᎘" },
+          { "keys": ["_0"], "char": "᎙" },
+          { "keys": ["?"], "char": "፧" },
+          { "keys": [":+"], "char": "፠" },
+          { "keys": [":#"], "char": "፨" }
+        ]
+      },
+      {
+        "name": "Ge'ez Direct Numbers (Unicode Mode)",
+        "entries": [
+          { "keys": ["1"], "char": "፩" },
+          { "keys": ["2"], "char": "፪" },
+          { "keys": ["3"], "char": "፫" },
+          { "keys": ["4"], "char": "፬" },
+          { "keys": ["5"], "char": "፭" },
+          { "keys": ["6"], "char": "፮" },
+          { "keys": ["7"], "char": "፯" },
+          { "keys": ["8"], "char": "፰" },
+          { "keys": ["9"], "char": "፱" },
+          { "keys": ["10"], "char": "፲" },
+          { "keys": ["20"], "char": "፳" },
+          { "keys": ["30"], "char": "፴" },
+          { "keys": ["40"], "char": "፵" },
+          { "keys": ["50"], "char": "፶" },
+          { "keys": ["60"], "char": "፷" },
+          { "keys": ["70"], "char": "፸" },
+          { "keys": ["80"], "char": "፹" },
+          { "keys": ["90"], "char": "፺" },
+          { "keys": ["100"], "char": "፻" },
+          { "keys": ["1000"], "char": "፲፻" },
+          { "keys": ["10000"], "char": "፼" }
+        ]
+      },
+      {
+        "name": "Me'en / Mursi / Suri / Dizi",
+        "entries": [
+          { "keys": ["hoa"], "char": "ሇ" },
+          { "keys": ["loa"], "char": "ⶀ" },
+          { "keys": ["moa"], "char": "ⶁ" },
+          { "keys": ["roa"], "char": "ⶂ" },
+          { "keys": ["soa"], "char": "ⶃ" },
+          { "keys": ["xoa"], "char": "ⶄ" },
+          { "keys": ["qoa"], "char": "ቇ" },
+          { "keys": ["boa"], "char": "ⶅ" },
+          { "keys": ["toa"], "char": "ⶆ" },
+          { "keys": ["coa"], "char": "ⶇ" },
+          { "keys": ["hhoa"], "char": "ኇ" },
+          { "keys": ["noa"], "char": "ⶈ" },
+          { "keys": ["Noa"], "char": "ⶉ" },
+          { "keys": ["oa"], "char": "ⶊ" },
+          { "keys": ["koa"], "char": "ኯ" },
+          { "keys": ["woa"], "char": "ዏ" },
+          { "keys": ["zoa"], "char": "ⶋ" },
+          { "keys": ["yoa"], "char": "ዯ" },
+          { "keys": ["doa"], "char": "ⶌ" },
+          { "keys": ["Doa"], "char": "ⶍ" },
+          { "keys": ["joa"], "char": "ⶎ" },
+          { "keys": ["goa"], "char": "ጏ" },
+          { "keys": ["Toa"], "char": "ⶏ" },
+          { "keys": ["Coa"], "char": "ⶐ" },
+          { "keys": ["Poa"], "char": "ⶑ" },
+          { "keys": ["SSoa"], "char": "ፇ" },
+          { "keys": ["poa"], "char": "ⶒ" }
+        ]
+      },
+      {
+        "name": "Me'en / Mursi / Suri / Dizi & Historical Oromo / Sidama",
+        "entries": [
+          { "keys": ["De"], "char": "ዸ" },
+          { "keys": ["Du"], "char": "ዹ" },
+          { "keys": ["Di"], "char": "ዺ" },
+          { "keys": ["Da"], "char": "ዻ" },
+          { "keys": ["Die"], "char": "ዼ" },
+          { "keys": ["D"], "char": "ዽ" },
+          { "keys": ["Do"], "char": "ዾ" },
+          { "keys": ["Dua"], "char": "ዿ" }
+        ]
+      },
+      {
+        "name": "Sebatbeit",
+        "entries": [
+          { "keys": ["qye"], "char": "ⷀ" },
+          { "keys": ["qyu"], "char": "ⷁ" },
+          { "keys": ["qyi"], "char": "ⷂ" },
+          { "keys": ["qya"], "char": "ⷃ" },
+          { "keys": ["qyie"], "char": "ⷄ" },
+          { "keys": ["qy"], "char": "ⷅ" },
+          { "keys": ["qyo"], "char": "ⷆ" },
+          { "keys": ["kye"], "char": "ⷈ" },
+          { "keys": ["kyu"], "char": "ⷉ" },
+          { "keys": ["kyi"], "char": "ⷊ" },
+          { "keys": ["kya"], "char": "ⷋ" },
+          { "keys": ["kyie"], "char": "ⷌ" },
+          { "keys": ["ky"], "char": "ⷍ" },
+          { "keys": ["kyo"], "char": "ⷎ" },
+          { "keys": ["Kye"], "char": "ⷐ" },
+          { "keys": ["Kyu"], "char": "ⷑ" },
+          { "keys": ["Kyi"], "char": "ⷒ" },
+          { "keys": ["Kya"], "char": "ⷓ" },
+          { "keys": ["Kyie"], "char": "ⷔ" },
+          { "keys": ["Ky"], "char": "ⷕ" },
+          { "keys": ["Kyo"], "char": "ⷖ" },
+          { "keys": ["gye"], "char": "ⷘ" },
+          { "keys": ["gyu"], "char": "ⷙ" },
+          { "keys": ["gyi"], "char": "ⷚ" },
+          { "keys": ["gya"], "char": "ⷛ" },
+          { "keys": ["gyie"], "char": "ⷜ" },
+          { "keys": ["gy"], "char": "ⷝ" },
+          { "keys": ["gyo"], "char": "ⷞ" },
+          { "keys": ["mue"], "char": "ᎀ" },
+          { "keys": ["mui"], "char": "ᎁ" },
+          { "keys": ["muie"], "char": "ᎂ" },
+          { "keys": ["muu"], "char": "ᎃ" },
+          { "keys": ["bue"], "char": "ᎄ" },
+          { "keys": ["bui"], "char": "ᎅ" },
+          { "keys": ["buie"], "char": "ᎆ" },
+          { "keys": ["buu"], "char": "ᎇ" },
+          { "keys": ["fue"], "char": "ᎈ" },
+          { "keys": ["fui"], "char": "ᎉ" },
+          { "keys": ["fuie"], "char": "ᎊ" },
+          { "keys": ["fuu"], "char": "ᎋ" },
+          { "keys": ["pue"], "char": "ᎌ" },
+          { "keys": ["pui"], "char": "ᎍ" },
+          { "keys": ["puie"], "char": "ᎎ" },
+          { "keys": ["puu"], "char": "ᎏ" }
+        ]
+      },
+      {
+        "name": "Tigrinya",
+        "entries": [
+          { "keys": ["Qe"], "char": "ቐ" },
+          { "keys": ["Qu"], "char": "ቑ" },
+          { "keys": ["Qi"], "char": "ቒ" },
+          { "keys": ["Qa"], "char": "ቓ" },
+          { "keys": ["Qie"], "char": "ቔ" },
+          { "keys": ["Q"], "char": "ቕ" },
+          { "keys": ["Qo"], "char": "ቖ" },
+          { "keys": ["Que"], "char": "ቘ" },
+          { "keys": ["Qui"], "char": "ቚ" },
+          { "keys": ["Quu"], "char": "ቝ" },
+          { "keys": ["Qua"], "char": "ቛ" },
+          { "keys": ["Quie"], "char": "ቜ" },
+          { "keys": ["Kue"], "char": "ዀ" },
+          { "keys": ["Kui"], "char": "ዂ" },
+          { "keys": ["Kuu"], "char": "ዅ" },
+          { "keys": ["Kua"], "char": "ዃ" },
+          { "keys": ["Kuie"], "char": "ዄ" }
+        ]
+      }
+    ]
+  }
+}

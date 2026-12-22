@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>AmharicKeyboard</AssemblyName>
+    <RootNamespace>AmharicKeyboard.App</RootNamespace>
+    <ApplicationIcon>Assets\app.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Version>1.0.0</Version>
+    <Product>Amharic Phonetic Keyboard</Product>
+    <Company>yefoni</Company>
+    <Authors>yefoni</Authors>
+    <Copyright>Copyright © yefoni</Copyright>
+    <Description>Windows Desktop Amharic Phonetic Keyboard by yefoni</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AmharicKeyboard.Core\AmharicKeyboard.Core.csproj" />
+  </ItemGroup>
+</Project>

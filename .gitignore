@@ -1,0 +1,22 @@
+# .NET / Visual Studio build outputs
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# Published binaries & installers
+publish/
+publish-net48/
+publish-standalone/
+installer_output/
+
+# Swift / macOS build outputs
+macos-app/.build/
+macos-app/.swiftpm/
+macos-app/dist/
+.DS_Store
+
+# Editor / OS temp files
+Thumbs.db
+*.tmp
