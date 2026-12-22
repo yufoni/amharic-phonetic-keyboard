@@ -38,6 +38,13 @@ public struct MappingEntry: Codable, Identifiable, Sendable {
     public let char: String
     public let description: String?
 
+    public init(order: Int? = nil, keys: [String], char: String, description: String? = nil) {
+        self.order = order
+        self.keys = keys
+        self.char = char
+        self.description = description
+    }
+
     public var keysDisplay: String {
         keys.joined(separator: " / ")
     }

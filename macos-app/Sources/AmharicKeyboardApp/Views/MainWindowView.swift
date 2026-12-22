@@ -389,20 +389,24 @@ public struct MainWindowView: View {
         }
 
         return HStack(spacing: 12) {
-            List(filteredPunct) { p in
-                HStack {
-                    Text(p.char).font(.title3).frame(width: 34)
-                    Text(p.keysDisplay).font(.system(.body, design: .monospaced)).frame(width: 66, alignment: .leading)
-                    Text(p.description ?? "").foregroundColor(.secondary)
+            List {
+                ForEach(filteredPunct) { p in
+                    HStack {
+                        Text(p.char).font(.title3).frame(width: 34)
+                        Text(p.keysDisplay).font(.system(.body, design: .monospaced)).frame(width: 66, alignment: .leading)
+                        Text(p.description ?? "").foregroundColor(.secondary)
+                    }
                 }
             }
-            List(filteredNums) { n in
-                let amKey = n.keysDisplay
-                let uniKey = amKey.hasPrefix("'") ? String(amKey.dropFirst()) : amKey
-                HStack {
-                    Text(n.char).font(.title3).frame(width: 44)
-                    Text("Amharic: \(amKey)").font(.system(.caption, design: .monospaced)).frame(maxWidth: .infinity, alignment: .leading)
-                    Text("Unicode: \(uniKey)").font(.system(.caption, design: .monospaced)).frame(maxWidth: .infinity, alignment: .leading)
+            List {
+                ForEach(filteredNums) { n in
+                    let amKey = n.keysDisplay
+                    let uniKey = amKey.hasPrefix("'") ? String(amKey.dropFirst()) : amKey
+                    HStack {
+                        Text(n.char).font(.title3).frame(width: 44)
+                        Text("Amharic: \(amKey)").font(.system(.caption, design: .monospaced)).frame(maxWidth: .infinity, alignment: .leading)
+                        Text("Unicode: \(uniKey)").font(.system(.caption, design: .monospaced)).frame(maxWidth: .infinity, alignment: .leading)
+                    }
                 }
             }
         }
